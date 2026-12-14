@@ -1,16 +1,16 @@
-# PArty assets
+# Party assets
 
-The logo, the banners and the colours of [PArty](https://github.com/partylang/party).
+The logo, the banners and the colours of [Party](https://github.com/partylang/party).
 
 <p align="center">
-  <img src="logo/mark-dark.svg" alt="The PArty mark on dark" width="180">
+  <img src="logo/mark-dark.svg" alt="The Party mark on dark" width="180">
   &nbsp;&nbsp;
-  <img src="logo/mark-light.svg" alt="The PArty mark on light" width="180">
+  <img src="logo/mark-light.svg" alt="The Party mark on light" width="180">
 </p>
 
 <p align="center">
-  <img src="logo/wordmark-dark.svg" alt="The PArty wordmark on dark" width="48%">
-  <img src="logo/wordmark-light.svg" alt="The PArty wordmark on light" width="48%">
+  <img src="logo/wordmark-dark.svg" alt="The Party wordmark on dark" width="48%">
+  <img src="logo/wordmark-light.svg" alt="The Party wordmark on light" width="48%">
 </p>
 
 ## Which file for what

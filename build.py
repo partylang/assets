@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws the PArty logo set.
+"""Draws the Party logo set.
 
     python3 build.py
 
@@ -19,11 +19,11 @@ RED, ORANGE, YELLOW = "#ff2d55", "#ff8a00", "#ffd60a"
 INK, PAPER = "#0e0c12", "#ffffff"
 
 STROKE = 58
-# P and A, on a 512 grid: cap height from y=150 to y=372.
+# P, on a 512 grid: cap height from y=150 to y=372.
 P = "M118,372 V150 H190 a62,62 0 0 1 0,124 H118"
-A = "M270,372 L352,150 L434,372 M303,300 H401"
-# r, t and y for the wordmark, continuing to the right of the A.
-RTY = "M530,372 V236 M530,300 a58,58 0 0 1 58,-58  M700,170 V372 M664,240 H744  M816,236 L876,372 M936,236 L846,440"
+# a, r, t and y for the wordmark, in lower case, continuing to the right of the P.
+ARTY = ("M436,236 V372 M436,304 a61,68 0 1 0 -122,0 a61,68 0 1 0 122,0  "
+        "M530,372 V236 M530,300 a58,58 0 0 1 58,-58  M700,170 V372 M664,240 H744  M816,236 L876,372 M936,236 L846,440")
 
 
 def gradient(light=False):
@@ -63,18 +63,18 @@ def mark(background):
     light = background == "light"
     body = backdrop(512, 512, light) if background else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" '
-            f'aria-label="PArty"><defs>{gradient(light)}{DEFS_DARK if background == "dark" else ""}</defs>{body}'
-            f'<g transform="translate(-20,-5)">{strokes(P + " " + A, "url(#fire)")}{confetti(light)}</g></svg>\n')
+            f'aria-label="Party"><defs>{gradient(light)}{DEFS_DARK if background == "dark" else ""}</defs>{body}'
+            f'<g transform="translate(62,-5)">{strokes(P, "url(#fire)")}</g><g transform="translate(-20,-5)">{confetti(light)}</g></svg>\n')
 
 
 def wordmark(background):
-    """PArty spelled out. background: "dark", "light", or None for transparent with dark letters."""
+    """Party spelled out. background: "dark", "light", or None for transparent with dark letters."""
     light = background != "dark"
     ink = PAPER if background == "dark" else INK
     body = backdrop(1060, 560, background == "light") if background else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" width="1060" height="560" role="img" '
-            f'aria-label="PArty"><defs>{gradient(light)}{DEFS_DARK if background == "dark" else ""}</defs>{body}'
-            f'<g transform="translate(30,12)">{strokes(P + " " + A, "url(#fire)")}{strokes(RTY, ink)}{confetti(light)}</g></svg>\n')
+            f'aria-label="Party"><defs>{gradient(light)}{DEFS_DARK if background == "dark" else ""}</defs>{body}'
+            f'<g transform="translate(30,12)">{strokes(P, "url(#fire)")}{strokes(ARTY, ink)}{confetti(light)}</g></svg>\n')
 
 
 def rasterise(svg_path, png_path, width, height):
