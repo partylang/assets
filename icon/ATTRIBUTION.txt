@@ -1,4 +1,16 @@
+party-popper.svg (the full-colour popper, used at 64 px and larger)
 Party popper by Sensa
 Source: https://www.svgrepo.com/svg/434191/party-popper/
-License: PD — https://www.svgrepo.com/page/licensing/#PD
+License: PD - https://www.svgrepo.com/page/licensing/#PD
 Author/source link: https://sensa.co/emoji/
+
+party-flat.svg, party-mono.svg, favicon.svg, favicon.ico, icon-16.png, icon-32.png, icon-48.png,
+and logo/mark-flat* (the flat popper, used below 64 px; drawn by build.py)
+Party popper by Twitter, from Twemoji, recoloured to Party's colours; the
+one-colour version is the same shapes in a single colour.
+Source: https://www.svgrepo.com/svg/406848/party-popper
+License: SVG Repo lists it as MIT (https://www.svgrepo.com/page/licensing/#MIT);
+Twemoji itself licenses its graphics under CC-BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). This notice gives the credit
+both ask for.
+Author/source link: https://github.com/twitter/twemoji
