@@ -75,3 +75,10 @@ PNGs are made with headless Google Chrome. The banners are drawn in the main
 repository, from its benchmark results (`docs/assets/build.py`), and copied
 here; the social preview is the hero banner on the dark ground. The files in
 `icon/` are not redrawn by the script.
+
+## Licence
+
+The logo, the wordmark and the banners are copyright © 2026
+[Camouflage Networks, Inc.](https://camouflagenetworks.com/party) and released
+under the [MIT licence](LICENSE). The party popper itself is in the public
+domain, as above.
