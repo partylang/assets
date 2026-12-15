@@ -73,8 +73,8 @@ The popper comes from `icon/party-popper.svg`; the letters are drawn as
 strokes, not set in a font, so the logo looks the same on every machine. The
 PNGs are made with headless Google Chrome. The banners are drawn in the main
 repository, from its benchmark results (`docs/assets/build.py`), and copied
-here; the social preview is the hero banner on the dark ground. The files in
-`icon/` are not redrawn by the script.
+here; the social preview is the light hero banner on a ground of the popper's
+cream. The files in `icon/` are not redrawn by the script.
 
 ## Licence
 
